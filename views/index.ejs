@@ -1,0 +1,23 @@
+<%- include('templates/header') %>
+
+<div class="row justify-content-center">
+  <div class="col-md-6 text-center">
+    <% if (loggedIn) { %>
+      <h1 class="display-5 mb-4">Hello, <%= name %>! 👋</h1>
+      <p class="lead text-muted mb-4">Welcome back to CatZone.</p>
+      <div class="d-grid gap-3 col-8 mx-auto">
+        <a href="/members" class="btn btn-primary btn-lg">Go to Members Area</a>
+        <a href="/logout" class="btn btn-outline-secondary btn-lg">Logout</a>
+      </div>
+    <% } else { %>
+      <h1 class="display-5 mb-3">Welcome to CatZone 🐾</h1>
+      <p class="lead text-muted mb-4">The internet's premier destination for cat appreciation.</p>
+      <div class="d-grid gap-3 col-8 mx-auto">
+        <a href="/signup" class="btn btn-primary btn-lg">Sign Up</a>
+        <a href="/login" class="btn btn-outline-primary btn-lg">Log In</a>
+      </div>
+    <% } %>
+  </div>
+</div>
+
+<%- include('templates/footer') %>

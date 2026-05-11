@@ -1,0 +1,20 @@
+<%- include('templates/header') %>
+
+<h1 class="mb-4">Hello, <%= name %>. 🐱</h1>
+<p class="text-muted mb-4">Here are today's featured cats just for you.</p>
+
+<div class="row g-4 mb-5">
+  <div class="col-12 col-md-4">
+    <img src="/cat1.jpg" class="img-fluid rounded shadow" alt="Cat 1" />
+  </div>
+  <div class="col-12 col-md-4">
+    <img src="/cat2.jpg" class="img-fluid rounded shadow" alt="Cat 2" />
+  </div>
+  <div class="col-12 col-md-4">
+    <img src="/cat3.jpg" class="img-fluid rounded shadow" alt="Cat 3" />
+  </div>
+</div>
+
+<a href="/logout" class="btn btn-outline-danger">Sign Out</a>
+
+<%- include('templates/footer') %>
